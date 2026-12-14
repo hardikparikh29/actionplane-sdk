@@ -44,6 +44,7 @@ Connect any Streamable HTTP MCP client to `https://www.actionplane.ai/mcp`:
 - **Slides.com Overview Deck:** [ActionPlane — Control Plane for AI Agent Writes](https://slides.com/gixo/actionplane)
 - **F6S Software Profile:** [ActionPlane on F6S](https://www.f6s.com/software/actionplane)
 - **SaaSHub Profile (Verified):** [ActionPlane on SaaSHub](https://www.saashub.com/actionplane)
+- **PricingSaaS Profile:** [ActionPlane Pricing on PricingSaaS](https://pricingsaas.com/companies/actionplane)
 - **Linktree Hub:** [ActionPlane on Linktree](https://linktr.ee/gixo.ai)
 
 ## License
