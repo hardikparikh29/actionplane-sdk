@@ -1,0 +1,58 @@
+{
+  "author": "hardikparikh29",
+  "authorUrl": "https://github.com/hardikparikh29",
+  "cloudEndpoint": "https://www.actionplane.ai/mcp",
+  "description": "Control plane for AI-initiated enterprise writes: field-level previews, policy checks, SHA-256 human approvals, immutable audit trails, and rollback across CRM, ITSM, and ERP.",
+  "homepage": "https://www.actionplane.ai",
+  "identifier": "hardikparikh29-actionplane-sdk",
+  "name": "ActionPlane",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "ai-governance",
+    "guardrails",
+    "human-in-the-loop",
+    "approvals",
+    "rollback",
+    "enterprise-ai"
+  ],
+  "tools": [
+    {
+      "name": "actionplane_analyze_action",
+      "description": "Deterministically analyze a proposed enterprise write (CRM, Support, ERP) for policy, risk, field diffs, and rollback plan.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "actionKey": {
+            "type": "string"
+          },
+          "connectorKey": {
+            "type": "string"
+          },
+          "resourceId": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "payload": {
+            "type": "object",
+            "description": "Proposed action payload as a JSON object."
+          },
+          "payloadJson": {
+            "type": "string",
+            "deprecated": true,
+            "description": "Deprecated: pass payload as a JSON object instead."
+          }
+        },
+        "required": [
+          "actionKey"
+        ]
+      }
+    }
+  ],
+  "version": "1.0.0",
+  "icon": "https://www.actionplane.ai/brand/logo-512.png"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "actionplane-sdk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Control plane for AI-initiated enterprise writes: field-level previews, policy checks, SHA-256 human approvals, immutable audit trails, and rollback across CRM, ITSM, and ERP.",
+  "homepage": "https://www.actionplane.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hardikparikh29/actionplane-sdk.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ai-governance",
+    "guardrails",
+    "human-in-the-loop",
+    "approvals",
+    "rollback",
+    "enterprise-ai"
+  ]
+}
