@@ -34,6 +34,18 @@ Connect any Streamable HTTP MCP client to `https://www.actionplane.ai/mcp`:
 - [Security & Data Handling](https://www.actionplane.ai/security-and-data-handling)
 - [Live Product Demo (0:51)](https://www.youtube.com/watch?v=mPHI77ejf7A)
 
+## Official Profiles & Resources
+
+- **Official MCP Registry:** [ai.actionplane/mcp (v1.0.0)](https://registry.modelcontextprotocol.io/v0.1/servers/ai.actionplane%2Fmcp/versions/1.0.0)
+- **LobeHub MCP Marketplace:** [ActionPlane on LobeHub MCP](https://lobehub.com/mcp/hardikparikh29-actionplane-sdk)
+- **Context7 Documentation Index:** [ActionPlane SDKs on Context7](https://context7.com/hardikparikh29/actionplane-sdk)
+- **Glama MCP Connector:** [ActionPlane on Glama](https://glama.ai/mcp/connectors/ai.actionplane/mcp)
+- **Whop Storefront (Free Developer):** [ActionPlane on Whop](https://whop.com/actionplane/) · [Free Developer Listing](https://whop.com/actionplane/actionplane-free-developer/)
+- **Slides.com Overview Deck:** [ActionPlane — Control Plane for AI Agent Writes](https://slides.com/gixo/actionplane)
+- **F6S Software Profile:** [ActionPlane on F6S](https://www.f6s.com/software/actionplane)
+- **SaaSHub Profile (Verified):** [ActionPlane on SaaSHub](https://www.saashub.com/actionplane)
+- **Linktree Hub:** [ActionPlane on Linktree](https://linktr.ee/gixo.ai)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
