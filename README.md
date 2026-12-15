@@ -42,6 +42,7 @@ Connect any Streamable HTTP MCP client to `https://www.actionplane.ai/mcp`:
 - **Glama MCP Connector:** [ActionPlane on Glama](https://glama.ai/mcp/connectors/ai.actionplane/mcp)
 - **Whop Storefront (Free Developer):** [ActionPlane on Whop](https://whop.com/actionplane/) · [Free Developer Listing](https://whop.com/actionplane/actionplane-free-developer/)
 - **Slides.com Overview Deck:** [ActionPlane — Control Plane for AI Agent Writes](https://slides.com/gixo/actionplane)
+- **Heyzine Flipbook Overview:** [ActionPlane — Control Plane for AI-Initiated Enterprise Writes (2026)](https://heyzine.com/flip-book/1773c34ad1.html)
 - **F6S Software Profile:** [ActionPlane on F6S](https://www.f6s.com/software/actionplane)
 - **SaaSHub Profile (Verified):** [ActionPlane on SaaSHub](https://www.saashub.com/actionplane)
 - **PricingSaaS Profile:** [ActionPlane Pricing on PricingSaaS](https://pricingsaas.com/companies/actionplane)
