@@ -46,6 +46,7 @@ Connect any Streamable HTTP MCP client to `https://www.actionplane.ai/mcp`:
 - **SaaSHub Profile (Verified):** [ActionPlane on SaaSHub](https://www.saashub.com/actionplane)
 - **PricingSaaS Profile:** [ActionPlane Pricing on PricingSaaS](https://pricingsaas.com/companies/actionplane)
 - **Linktree Hub:** [ActionPlane on Linktree](https://linktr.ee/gixo.ai)
+- **DevHunt Launch Listing:** [ActionPlane on DevHunt](https://devhunt.org/tool/actionplane)
 - **DEV Community Engineering Article:** [Shipping Stateless Streamable HTTP Remote MCP Servers with OAuth 2.1 and Preview-Before-Apply Safety](https://dev.to/hardikparikh29/shipping-stateless-streamable-http-remote-mcp-servers-with-oauth-21-and-preview-before-apply-safety-1k9n)
 
 ## License
