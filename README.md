@@ -47,8 +47,8 @@ Connect any Streamable HTTP MCP client to `https://www.actionplane.ai/mcp`:
 - **F6S Software Profile:** [ActionPlane on F6S](https://www.f6s.com/software/actionplane)
 - **SaaSHub Profile (Verified):** [ActionPlane on SaaSHub](https://www.saashub.com/actionplane)
 - **PricingSaaS Profile:** [ActionPlane Pricing on PricingSaaS](https://pricingsaas.com/companies/actionplane)
-- **Linktree Hub:** [ActionPlane on Linktree](https://linktr.ee/gixo.ai)
-- **DevHunt Launch Listing:** [ActionPlane on DevHunt](https://devhunt.org/tool/actionplane)
+- **Official Link Hubs:** [ActionPlane on Linktree](https://linktr.ee/gixo.ai) · [ActionPlane on Beacons.ai](https://beacons.ai/gixoai)
+- **Launch Listings:** [ActionPlane on DevHunt](https://devhunt.org/tool/actionplane) · [ActionPlane on PeerPush](https://peerpush.com/p/actionplane)
 - **DEV Community Engineering Article:** [Shipping Stateless Streamable HTTP Remote MCP Servers with OAuth 2.1 and Preview-Before-Apply Safety](https://dev.to/hardikparikh29/shipping-stateless-streamable-http-remote-mcp-servers-with-oauth-21-and-preview-before-apply-safety-1k9n)
 - **Zenodo Open-Access Technical Overview (CERN):** [ActionPlane Control Plane & MCP Overview (2026)](https://zenodo.org/records/25260075) · DOI [`10.5281/zenodo.25260075`](https://doi.org/10.5281/zenodo.25260075)
 
